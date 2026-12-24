@@ -1,0 +1,10 @@
+config.php
+config.local.php
+.env
+storage/logs/*
+!storage/logs/.gitkeep
+public/uploads/*/*
+!public/uploads/*/.gitkeep
+.DS_Store
+.vscode/
+.idea/
